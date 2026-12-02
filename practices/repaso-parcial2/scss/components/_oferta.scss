@@ -17,6 +17,45 @@
 //         y nada de .oferta__titulo escrito entero: se anida con &__titulo.
 //
 // Comprueba: docker compose run --rm web npm run comprobar 3
-@use "../tokens" as *;
+@use '../tokens' as *;
 
-// ✍️ 3 · Escribe aquí la regla .oferta { … }
+.oferta {
+	background-color: $color-superficie;
+	border-radius: $radius-md;
+	border: 2px solid $color-marca-suave;
+	padding: $space-md;
+
+	&__titulo {
+		margin: 0 0 $space-xs;
+	}
+
+	&__texto {
+		color: $color-suave;
+	}
+
+	&__precio {
+		color: $color-marca;
+		font-weight: 700;
+	}
+
+	&__boton {
+		background-color: $color-marca;
+		border-radius: $radius-md;
+		color: $color-sobre-marca;
+		padding: $space-md;
+		text-decoration: none;
+
+		&:hover {
+			background-color: $color-texto;
+		}
+	}
+
+	&--destacada {
+		background-color: $color-acento-suave;
+		border-color: $color-acento;
+
+		.oferta__boton {
+			background-color: $color-acento;
+		}
+	}
+}

@@ -1,5 +1,23 @@
 // _cartel.scss — ✍️ SIN MIRAR 3 · El cartel del festivo en BEM + SASS.
 // El enunciado está en la web («Ahora sin mirar» del bloque 3).
-@use "../tokens" as *;
+@use '../tokens' as *;
 
-// ✍️ SIN MIRAR 3 · Escribe aquí
+.cartel {
+	background-color: $color-marca-suave;
+	border-radius: $radius-md;
+	gap: $space-md;
+
+	&__titulo {
+		height: 1rem;
+		margin-top: 0;
+	}
+
+	&__texto {
+		margin: 0;
+	}
+
+	&--festivo {
+		background-color: $color-acento-suave;
+		border-left: 6px solid $color-acento;
+	}
+}
