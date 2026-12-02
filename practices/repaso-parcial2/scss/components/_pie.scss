@@ -6,5 +6,26 @@
   padding: $space-md;
   color: $color-suave;
   font-size: 0.875rem;
-  // ✍️ SIN MIRAR 1 · Escribe aquí
+  display: grid;
+  grid-template-areas: 
+    "horario"
+    "contacto"
+    "redes";
+
+  &__contacto {
+    grid-area: contacto;
+  }
+
+  &__horario {
+    grid-area: horario;
+  }
+
+  &__redes {
+    grid-area: redes;
+  }
+
+  @include desde($bp-lg) {
+    grid-template-areas: "contacto horario redes";
+    grid-template-columns: 2fr 2fr 1fr;
+  }
 }

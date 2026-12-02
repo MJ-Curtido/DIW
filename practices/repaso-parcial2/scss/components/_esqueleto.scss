@@ -15,22 +15,46 @@
 //   ➕ Opcional: desde $bp-lg, que la página no pase de 75rem y quede centrada (max-width y margin-inline).
 //
 // Comprueba: docker compose run --rm web npm run comprobar 1 · y en el navegador, estrecha y ensancha la ventana.
-@use "../tokens" as *;
-@use "../mixins" as *;
+@use '../tokens' as *;
+@use '../mixins' as *;
 
 .plaza {
-  min-height: 100dvh;
-  // ✍️ 1 · Escribe aquí el grid y el mapa del móvil, y debajo la media query con el mapa de dos columnas
+	min-height: 100dvh;
+  display: grid;
+	grid-template-areas:
+		'cabecera'
+		'lateral'
+		'principal'
+		'pie';
+
+	@include desde($bp-md) {
+		grid-template-areas:
+			'cabecera cabecera'
+			'principal lateral'
+			'pie pie';
+		grid-template-columns: 1fr 18rem;
+	}
+
+  @include desde($bp-lg) {
+    margin-inline: auto;
+    max-width: 75rem;
+  }
 }
 
 .principal {
-  padding: $space-md;
-  // ✍️ 1 · su grid-area
+	padding: $space-md;
+	grid-area: principal;
 }
 
 .lateral {
-  padding: $space-md;
-  // ✍️ 1 · su grid-area
+	padding: $space-md;
+	grid-area: lateral;
 }
 
-// ✍️ 1 · y la grid-area de .cabecera y de .pie (aquí mismo: una regla para cada uno)
+.pie {
+	grid-area: pie;
+}
+
+.cabecera {
+	grid-area: cabecera;
+}
