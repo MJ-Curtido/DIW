@@ -7,9 +7,10 @@
 @import "tailwindcss";
 
 @theme {
-  --color-plaza: #2f6b3a;
-  --color-toldo: #c75f12;
   --color-crema: #fbf6ec;
+  --color-oliva: #5b6b1f;
+  --color-plaza: #2f6b3a;
   --color-tinta: #222;
+  --color-toldo: #c75f12;
   --radius-caja: 1rem;
 }
