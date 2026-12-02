@@ -8,40 +8,43 @@
 //   Así, en una fila de tarjetas con textos de distinta longitud, todos los botones quedan a la misma altura.
 //
 // Comprueba: docker compose run --rm web npm run comprobar 2 · mira la fila: ¿los botones están alineados?
-@use "../tokens" as *;
+@use '../tokens' as *;
 
 .puesto {
-  overflow: hidden;
-  border-radius: $radius-md;
-  background: $color-superficie;
-  // ✍️ 2b · Escribe aquí el flex de la tarjeta
+	background: $color-superficie;
+	border-radius: $radius-md;
+	display: flex;
+	overflow: hidden;
+	flex-direction: column;
 
-  &__imagen {
-    width: 100%;
-  }
+	&__imagen {
+		width: 100%;
+	}
 
-  &__cuerpo {
-    padding: $space-md;
-    // ✍️ 2b · Escribe aquí el flex del cuerpo
-  }
+	&__cuerpo {
+		display: flex;
+		flex-direction: column;
+		padding: $space-md;
+		flex: 1;
+	}
 
-  &__titulo {
-    margin: 0 0 $space-sm;
-    font-size: 1.125rem;
-  }
+	&__titulo {
+		margin: 0 0 $space-sm;
+		font-size: 1.125rem;
+	}
 
-  &__texto {
-    margin: 0 0 $space-md;
-    color: $color-suave;
-  }
+	&__texto {
+		margin: 0 0 $space-md;
+		color: $color-suave;
+	}
 
-  &__boton {
-    align-self: flex-start;
-    padding: $space-sm $space-md;
-    border-radius: $radius-md;
-    color: $color-sobre-marca;
-    background: $color-marca;
-    text-decoration: none;
-    // ✍️ 2b · Escribe aquí lo que lo manda al fondo
-  }
+	&__boton {
+		align-self: flex-start;
+		background: $color-marca;
+		border-radius: $radius-md;
+		color: $color-sobre-marca;
+		margin-top: auto;
+		padding: $space-sm $space-md;
+		text-decoration: none;
+	}
 }

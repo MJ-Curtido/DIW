@@ -1,26 +1,32 @@
 // _productores.scss — ✍️ SIN MIRAR 2 · La rejilla de productores y cada productor en fila.
 // El enunciado está en la web («Ahora sin mirar» del bloque 2).
-@use "../tokens" as *;
+@use '../tokens' as *;
 
 .productores {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  // ✍️ SIN MIRAR 2 · Escribe aquí
+	display: grid;
+	gap: $space-md;
+	grid-template-columns: repeat(auto-fill, minmax(min(20rem, 100%), 1fr));
+	list-style: none;
+	margin: 0;
+	padding: 0;
 }
 
 .productor {
-  padding: $space-sm;
-  border-radius: $radius-md;
-  background: $color-superficie;
-  // ✍️ SIN MIRAR 2 · Escribe aquí
+	align-items: center;
+	background: $color-superficie;
+	border-radius: $radius-md;
+	display: flex;
+	gap: $space-md;
+	padding: $space-sm;
 
-  &__foto {
-    border-radius: $radius-md;
-    // ✍️ SIN MIRAR 2 · Escribe aquí
-  }
+	&__foto {
+		border-radius: $radius-md;
+    flex: none;
+		min-width: 6rem;
+		width: 6rem;
+	}
 
-  &__texto {
-    margin: 0;
-  }
+	&__texto {
+		margin: 0;
+	}
 }

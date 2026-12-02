@@ -9,11 +9,13 @@
 //      el mínimo pasa a ser min(15rem, 100%)
 //
 // Comprueba: docker compose run --rm web npm run comprobar 2 · ensancha la ventana: 1, 2, 3 columnas…
-@use "../tokens" as *;
+@use '../tokens' as *;
 
 .puestos {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  // ✍️ 2a · Escribe aquí la rejilla (tres líneas)
+	display: grid;
+	gap: $space-lg;
+	grid-template-columns: repeat(auto-fit, minmax(min(15rem, 100%), 1fr));
+	list-style: none;
+	margin: 0;
+	padding: 0;
 }
