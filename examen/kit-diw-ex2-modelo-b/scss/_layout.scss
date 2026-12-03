@@ -1,0 +1,55 @@
+// _layout.scss · ✍️ T1 · el esqueleto de la página con Grid (UD4)
+//
+// La .escuela tiene cinco hijos: .barra, .portada, .clases, .info y .contacto.
+// Para las áreas usa estos nombres: barra, portada, clases, info y contacto.
+@use "tokens" as *;
+
+// ✍️ T1 (a) En móvil (sin media query), la .escuela es un grid con grid-template-areas de UNA sola columna,
+//    con las zonas en este orden: barra, portada, clases, info y contacto.
+.escuela {
+  max-width: 78rem;
+  margin-inline: auto;
+  background: $color-fondo;
+  display: grid;
+  grid-template-areas: 
+    "barra"
+    "portada"
+    "clases"
+    "info"
+    "contacto";
+  
+  @media (min-width: $bp-md) {
+    grid-template-columns: 15rem 1fr;
+    grid-template-areas:
+      "barra barra"
+      "portada portada"
+      "info clases"
+      "contacto contacto";
+  }
+}
+
+// ✍️ T1 (b) Cada zona tiene que decir en qué área va (grid-area).
+.barra {
+  grid-area: barra;
+}
+
+.portada {
+  grid-area: portada;
+}
+
+.clases {
+  padding: $espacio-lg;
+  grid-area: clases;
+}
+
+.info {
+  grid-area: info;
+}
+
+.contacto {
+  grid-area: contacto;
+}
+
+// ✍️ T1 (c) Desde $bp-md (50rem), con una media query, la .escuela pasa a DOS columnas: la de la izquierda, para la
+//    info, mide 15rem, y la de la derecha, para las clases, se estira (1fr). La info y las clases van en la misma
+//    fila, una al lado de la otra; la barra, la portada y el contacto ocupan, cada uno, una fila entera (las dos columnas).

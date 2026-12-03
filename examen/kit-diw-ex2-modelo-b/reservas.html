@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Reservas · Escuela de surf Ola Brava</title>
+    <link rel="stylesheet" href="/src/tailwind.css" />
+  </head>
+  <body class="flex min-h-screen flex-col bg-espuma font-sans text-slate-800">
+    <header class="flex items-center justify-between bg-ola px-6 py-4 text-espuma">
+      <a href="/" class="text-xl font-bold tracking-wide">OLA BRAVA</a>
+      <a href="/" class="text-sm underline underline-offset-4">← Volver a la portada</a>
+    </header>
+
+    <main class="mx-auto flex w-full max-w-4xl flex-1 flex-col gap-8 px-6 py-10">
+      <h1 class="text-3xl font-bold text-ola">Reserva tu clase</h1>
+
+      <ol class="grid gap-4 sm:grid-cols-3">
+        <li class="rounded-lg bg-white p-5 shadow-sm"><strong class="block text-coral">1. Elige</strong> el curso y el día.</li>
+        <li class="rounded-lg bg-white p-5 shadow-sm"><strong class="block text-coral">2. Llama</strong> o escríbenos por WhatsApp.</li>
+        <li class="rounded-lg bg-white p-5 shadow-sm"><strong class="block text-coral">3. Ven</strong> 15 minutos antes, con bañador y toalla.</li>
+      </ol>
+
+      <!-- ✍️ T4 · La oferta de diciembre, SOLO con clases de Tailwind (no escribas CSS).
+           Ponle las clases a la <section> de abajo (el botón ya está hecho: míralo de ejemplo):
+           - relleno por dentro y esquinas redondeadas;
+           - el fondo del color «ola» y el texto del color «espuma» (están en el @theme de src/tailwind.css);
+           - en móvil, el texto y el botón van uno debajo del otro, con hueco entre ellos (Grid de una columna);
+             desde md, en dos columnas. -->
+      <section id="oferta" class="p-6 rounded-2xl bg-ola text-espuma grid grid-cols-1 gap-4 md:grid-cols-2">
+        <div>
+          <h2 class="text-xl font-bold">Regala surf esta Navidad</h2>
+          <p>Bono de 5 sesiones con un 20 % de descuento hasta el 6 de enero. Lo enviamos en una tarjeta para regalar.</p>
+        </div>
+        <a href="#" class="self-center justify-self-start rounded-full bg-espuma px-5 py-2 font-semibold whitespace-nowrap text-ola md:justify-self-end">Quiero el bono</a>
+      </section>
+    </main>
+
+    <footer class="bg-ola px-6 py-4 text-sm text-espuma/80">© 2026 Escuela de surf Ola Brava · Examen Parcial 2 de DIW · Modelo B</footer>
+  </body>
+</html>

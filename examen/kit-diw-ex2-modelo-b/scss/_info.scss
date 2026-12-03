@@ -1,0 +1,33 @@
+// _info.scss · 👀 ya está hecho.
+@use "tokens" as *;
+
+.info {
+  padding: $espacio-lg;
+  background: $color-suave-fondo;
+}
+
+.info__titulo {
+  display: flex;
+  gap: $espacio-sm;
+  align-items: center;
+  margin-top: 0;
+}
+
+.info__icono {
+  width: 1.6rem;
+  height: 1.6rem;
+  color: $color-acento;
+}
+
+.info__datos {
+  margin: 0 0 $espacio-lg;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    justify-content: space-between;
+    padding: $espacio-sm 0;
+    border-bottom: 1px solid $color-marca;
+  }
+}

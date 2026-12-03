@@ -1,0 +1,38 @@
+// _tokens.scss · 👀 los tokens de la escuela. Los colores SOLO se escriben aquí.
+
+// La paleta
+$mar-900: #08343d;
+$mar-700: #0b5f6e;
+$mar-100: #d7f0ef;
+$espuma: #effaf9;
+$arena-200: #f6e3bd;
+$coral-500: #e0583a;
+$gris-600: #52606a;
+$tinta: #14232b;
+$blanco: #fff;
+
+// Los colores con significado: son los que se usan en los demás ficheros
+$color-marca: $mar-700;
+$color-marca-oscuro: $mar-900;
+$color-sobre-marca: $espuma;
+$color-acento: $coral-500;
+$color-fondo: $espuma;
+$color-superficie: $blanco;
+$color-resalte: $arena-200;
+$color-suave-fondo: $mar-100;
+$color-texto: $tinta;
+$color-suave: $gris-600;
+
+// Letras
+$fuente-texto: system-ui, sans-serif;
+$fuente-titulos: "Trebuchet MS", system-ui, sans-serif;
+
+// Espacios y esquinas
+$espacio-sm: 0.5rem;
+$espacio-md: 1rem;
+$espacio-lg: 1.5rem;
+$espacio-xl: 2.5rem;
+$radio: 0.75rem;
+
+// Punto de corte: de móvil a pantalla ancha
+$bp-md: 50rem;

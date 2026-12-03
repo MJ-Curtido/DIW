@@ -1,0 +1,21 @@
+// _contacto.scss · 👀 ya está hecho.
+@use "tokens" as *;
+
+.contacto {
+  padding: $espacio-lg;
+  font-size: 0.9rem;
+  color: $color-sobre-marca;
+  background: $color-marca-oscuro;
+
+  p {
+    margin: 0;
+  }
+
+  a {
+    color: inherit;
+  }
+}
+
+.contacto__modelo {
+  opacity: 0.7;
+}

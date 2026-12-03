@@ -1,0 +1,10 @@
+/* tailwind.css · 👀 la hoja de reservas.html: solo Tailwind. Ya está hecha: no hace falta tocarla. */
+@import "tailwindcss" source(none);
+@source "../reservas.html";
+
+/* Los colores de la escuela. Con ellos tienes bg-ola, text-ola, border-ola, bg-espuma, text-espuma… */
+@theme {
+  --color-ola: #0b5f6e;
+  --color-espuma: #effaf9;
+  --color-coral: #f26b4a;
+}

@@ -1,0 +1,48 @@
+// _prevision.scss · ✍️ T3 · la previsión de olas de la semana, en BEM y con SASS (UD5)
+//
+// Antes, en index.html, pon las clases BEM a los tres días (lo explica el comentario ✍️ T3 de allí).
+@use "tokens" as *;
+
+.semana {
+  display: grid;
+  gap: $espacio-md;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+// 👀 El bloque .prevision ya tiene su estilo.
+// ✍️ T3 (b) Dentro de .prevision, ANIDA con & sus tres elementos y su modificador (no escribas fuera el nombre entero):
+//    - el día: en negrita, en mayúsculas y del color $color-marca;
+//    - las olas: letra grande (1.4rem), en negrita y sin márgenes (margin: 0);
+//    - la nota: del color $color-suave y sin margen abajo;
+//    - el modificador «alerta»: fondo $color-resalte y un borde de 2px, sólido (solid), del color $color-acento.
+//    Usa los tokens de _tokens.scss: en este fichero no se escribe ningún color a mano.
+.prevision {
+  padding: $espacio-md $espacio-lg;
+  background: $color-superficie;
+  border: 2px solid $color-suave-fondo;
+  border-radius: $radio;
+
+  &__dia {
+    font-weight: bold;
+    text-transform: uppercase;
+    color: $color-marca;
+  }
+
+  &__olas {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin: 0;
+  }
+
+  &__nota {
+    color: $color-suave;
+    margin-bottom: 0;
+  }
+
+  &--alerta {
+    background-color: $color-resalte;
+    border: 2px solid $color-acento;
+  }
+}

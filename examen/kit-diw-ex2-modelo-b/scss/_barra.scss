@@ -1,0 +1,40 @@
+// _barra.scss · 👀 ya está hecho (Flexbox: el logo a un lado y el menú al otro).
+@use "tokens" as *;
+
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $espacio-sm $espacio-lg;
+  align-items: center;
+  justify-content: space-between;
+  padding: $espacio-md $espacio-lg;
+  color: $color-sobre-marca;
+  background: $color-marca;
+}
+
+.barra__marca {
+  display: block;
+  color: inherit;
+}
+
+.barra__logo {
+  display: block;
+  width: 10rem;
+  height: auto;
+}
+
+.barra__menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $espacio-md;
+
+  a {
+    color: inherit;
+    font-weight: 600;
+    text-decoration: none;
+
+    &:hover {
+      color: $color-resalte;
+    }
+  }
+}

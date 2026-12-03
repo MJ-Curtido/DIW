@@ -1,0 +1,71 @@
+// _cursos.scss · ✍️ T2 · la rejilla de cursos y la tarjeta de cada curso (UD4)
+@use "tokens" as *;
+
+// ✍️ T2 (a) La lista .cursos es una rejilla (grid) que decide sola cuántas columnas caben, SIN media queries:
+//    cada columna mide como mínimo 14rem y entre todas se reparten el espacio que sobra.
+//    Deja $espacio-lg de separación entre las tarjetas.
+.cursos {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: $espacio-lg;
+}
+
+// ✍️ T2 (b) Cada .curso es una caja flexible en COLUMNA: el nivel, el nombre, la descripción y el pie, uno debajo de otro.
+.curso {
+  padding: $espacio-lg;
+  background: $color-superficie;
+  border-top: 6px solid $color-marca;
+  border-radius: $radio;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 8%);
+  display: flex;
+  flex-direction: column;
+}
+
+.curso__nivel {
+  align-self: flex-start;
+  padding: 0.1rem 0.6rem;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: $color-marca-oscuro;
+  background: $color-suave-fondo;
+  border-radius: 999px;
+}
+
+.curso__nombre {
+  margin: $espacio-sm 0;
+  font-size: 1.2rem;
+}
+
+.curso__descripcion {
+  margin: 0 0 $espacio-md;
+  color: $color-suave;
+}
+
+// ✍️ T2 (c) El pie de la tarjeta, también con Flexbox: el precio a la izquierda y el botón a la derecha, en la misma
+//    fila. Y el pie va pegado al fondo de la tarjeta, aunque la descripción sea corta: así, en una fila de tarjetas,
+//    todos los pies quedan a la misma altura.
+.curso__pie {
+  padding-top: $espacio-sm;
+  border-top: 1px solid $color-suave-fondo;
+  display: flex;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.curso__precio {
+  font-size: 1.1rem;
+  font-weight: bold;
+  color: $color-marca;
+}
+
+.curso__boton {
+  padding: 0.35rem 0.9rem;
+  font-weight: 600;
+  color: $color-superficie;
+  text-decoration: none;
+  background: $color-acento;
+  border-radius: $radio;
+}

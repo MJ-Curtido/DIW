@@ -1,0 +1,28 @@
+// _portada.scss · 👀 ya está hecho. La foto ocupa todo el ancho, con la misma altura con <img> o con <picture>.
+@use "tokens" as *;
+
+.portada {
+  position: relative;
+  color: $color-sobre-marca;
+  background: $color-marca-oscuro;
+
+  img {
+    width: 100%;
+    max-height: 28rem;
+    object-fit: cover;
+  }
+}
+
+.portada__texto {
+  padding: $espacio-lg;
+
+  h1 {
+    margin: 0 0 $espacio-sm;
+    font-size: clamp(1.6rem, 1.2rem + 2vw, 2.6rem);
+  }
+
+  p {
+    margin: 0;
+    max-width: 40rem;
+  }
+}

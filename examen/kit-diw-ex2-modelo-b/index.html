@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Escuela de surf Ola Brava</title>
+    <link rel="stylesheet" href="/scss/main.scss" />
+  </head>
+  <body>
+    <div class="escuela">
+      <header class="barra">
+        <a class="barra__marca" href="/">
+          <!-- ✍️ T5 (d) Este logo da información: es el nombre de la escuela, dibujado. Haz que el lector de pantalla
+               lo anuncie como UNA imagen con nombre: role="img" en el <svg> y, como primer hijo del <svg>, un <title>
+               con el nombre de la escuela. -->
+          <svg role="img" class="barra__logo" viewBox="0 0 200 56" width="200" height="56">
+            <title>Escuela de surf Ola Brava</title>
+            <circle cx="28" cy="28" r="24" fill="#effaf9" />
+            <path d="M6 34 C14 20 30 16 40 24 C33 22 27 26 28 33 C34 30 42 32 50 36 C46 46 38 52 28 52 C16 52 8 44 6 34 Z" fill="#e0583a" />
+            <path d="M8 38 C16 32 24 32 30 36 C36 40 44 40 50 36" fill="none" stroke="#0b5f6e" stroke-width="3" stroke-linecap="round" />
+            <text x="62" y="30" fill="#effaf9" font-family="Trebuchet MS, sans-serif" font-size="22" font-weight="bold" letter-spacing="1">OLA BRAVA</text>
+            <text x="63" y="47" fill="#f6e3bd" font-family="system-ui, sans-serif" font-size="11" letter-spacing="2.5">ESCUELA DE SURF</text>
+          </svg>
+        </a>
+        <nav class="barra__menu" aria-label="Principal">
+          <a href="#cursos">Cursos</a>
+          <a href="#semana">Previsión</a>
+          <a href="/reservas.html">Reservas</a>
+        </nav>
+      </header>
+
+      <section class="portada">
+        <!-- ✍️ T5 (a), (b) y (c) La foto de la playa, con <picture>.
+             En public/img/ tienes la misma foto en tres anchos (400, 800 y 1200 px) y en tres formatos:
+             playa-400.avif, playa-400.webp, playa-400.jpg, playa-800.avif… La foto mide 1200 × 675.
+             (a) Cambia esta <img> por un <picture> con dos <source>, primero el AVIF y después el WebP, cada uno con
+                 su type. La <img> en JPG se queda dentro del <picture>, al final, para los navegadores antiguos.
+             (b) Cada <source> lleva en srcset los tres anchos (con su «w») y sizes="100vw" (la foto ocupa todo el ancho).
+             (c) La <img> lleva width y height (para que no salte la página al cargar) y un alt que cuente qué se ve
+                 en la foto a quien no puede verla (mírala en el navegador: /img/playa-800.jpg). Deja la clase portada__foto en la <img>. -->
+        <picture>
+          <source type="image/avif" srcset="/img/playa-400.avif 400w, /img/playa-800.avif 800w, /img/playa-1200.avif 1200w" sizes="100vw" />
+          <source type="image/webp" srcset="/img/playa-400.webp 400w, /img/playa-800.webp 800w, /img/playa-1200.webp 1200w" sizes="100vw" />
+          <img class="portada__foto" width="800" height="450" src="/img/playa-800.jpg" alt="una playa con un surfista surfeando una ola en un dia soleado" />
+        </picture>
+        <div class="portada__texto">
+          <h1>Tu primera ola te está esperando</h1>
+          <p>Escuela de surf en la playa de Los Lances desde 2009. Tabla y neopreno incluidos en todos los cursos.</p>
+        </div>
+      </section>
+
+      <main class="clases">
+        <h2 id="cursos">Cursos de invierno</h2>
+        <ul class="cursos">
+          <li class="curso">
+            <span class="curso__nivel">Iniciación</span>
+            <h3 class="curso__nombre">Bautismo de surf</h3>
+            <p class="curso__descripcion">Dos horas para ponerte de pie en la tabla por primera vez.</p>
+            <div class="curso__pie"><span class="curso__precio">35 €</span><a class="curso__boton" href="#">Reservar</a></div>
+          </li>
+          <li class="curso">
+            <span class="curso__nivel">Iniciación</span>
+            <h3 class="curso__nombre">Curso de fin de semana</h3>
+            <p class="curso__descripcion">Sábado y domingo, cuatro horas al día, con tabla, neopreno y fotos de recuerdo de tus primeras olas.</p>
+            <div class="curso__pie"><span class="curso__precio">90 €</span><a class="curso__boton" href="#">Reservar</a></div>
+          </li>
+          <li class="curso">
+            <span class="curso__nivel">Intermedio</span>
+            <h3 class="curso__nombre">Leer el mar</h3>
+            <p class="curso__descripcion">Corrientes, mareas y cómo elegir la ola.</p>
+            <div class="curso__pie"><span class="curso__precio">60 €</span><a class="curso__boton" href="#">Reservar</a></div>
+          </li>
+          <li class="curso">
+            <span class="curso__nivel">Avanzado</span>
+            <h3 class="curso__nombre">Maniobras con vídeo</h3>
+            <p class="curso__descripcion">Te grabamos desde la orilla y corregimos la técnica en la pantalla.</p>
+            <div class="curso__pie"><span class="curso__precio">75 €</span><a class="curso__boton" href="#">Reservar</a></div>
+          </li>
+          <li class="curso">
+            <span class="curso__nivel">Familias</span>
+            <h3 class="curso__nombre">Surf en familia</h3>
+            <p class="curso__descripcion">Para adultos con peques desde 6 años.</p>
+            <div class="curso__pie"><span class="curso__precio">110 €</span><a class="curso__boton" href="#">Reservar</a></div>
+          </li>
+          <li class="curso">
+            <span class="curso__nivel">Bono</span>
+            <h3 class="curso__nombre">Bono de 10 sesiones</h3>
+            <p class="curso__descripcion">Sesiones libres con monitor durante toda la temporada.</p>
+            <div class="curso__pie"><span class="curso__precio">250 €</span><a class="curso__boton" href="#">Reservar</a></div>
+          </li>
+        </ul>
+
+        <h2 id="semana">Previsión de olas</h2>
+        <!-- ✍️ T3 (a) Pon las clases BEM a los tres días: cada <li> es el bloque «prevision» y dentro tiene tres
+             elementos, el día, las olas y la nota (nómbralos dia, olas y nota). El tercer día es el de alerta: lleva
+             además el modificador «alerta». Después, su estilo en scss/_prevision.scss. -->
+        <ul class="semana">
+          <li class="prevision">
+            <p class="prevision__dia">Lunes 14</p>
+            <p class="prevision__olas">0,5 m</p>
+            <p class="prevision__nota">Mar en calma: perfecto para el bautismo de surf.</p>
+          </li>
+          <li class="prevision">
+            <p class="prevision__dia">Martes 15</p>
+            <p class="prevision__olas">1,2 m</p>
+            <p class="prevision__nota">Viento suave de tierra y olas ordenadas.</p>
+          </li>
+          <li class="prevision prevision--alerta">
+            <p class="prevision__dia">Miércoles 16</p>
+            <p class="prevision__olas">2,5 m</p>
+            <p class="prevision__nota">Mar de fondo: solo para surfistas con experiencia. Las clases de iniciación se pasan al jueves.</p>
+          </li>
+        </ul>
+      </main>
+
+      <aside class="info">
+        <h2 class="info__titulo">
+          <!-- ✍️ T5 (d) Este sol es solo un adorno (al lado ya pone «Hoy en la playa»): haz que el lector de pantalla no lo lea. -->
+          <svg class="info__icono" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4" />
+            <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+          </svg>
+          Hoy en la playa
+        </h2>
+        <ul class="info__datos">
+          <li><span>Agua</span><span>17 °C</span></li>
+          <li><span>Viento</span><span>NE 12 km/h</span></li>
+          <li><span>Marea alta</span><span>13:40</span></li>
+        </ul>
+        <p>Paseo de la Playa, s/n<br />Junto a la torre del socorrista</p>
+        <p><a href="/reservas.html">Reserva tu clase →</a></p>
+      </aside>
+
+      <footer class="contacto">
+        <p>© 2026 Escuela de surf Ola Brava · <a href="/reservas.html">Reservas</a></p>
+        <p class="contacto__modelo">Examen Parcial 2 de DIW · Modelo B</p>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+// _base.scss · 👀 ya está hecho.
+@use "tokens" as *;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: $fuente-texto;
+  line-height: 1.5;
+  color: $color-texto;
+  background: $color-fondo;
+}
+
+h1,
+h2,
+h3 {
+  font-family: $fuente-titulos;
+  line-height: 1.2;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: $color-marca;
+}
